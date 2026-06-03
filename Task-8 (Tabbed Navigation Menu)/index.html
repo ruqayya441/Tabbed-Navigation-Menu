@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Tab Navigation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="tabs-container">
+    
+    <div class="tabs-nav">
+      <button class="tab-link active" data-tab="home">Home</button>
+      <button class="tab-link" data-tab="profile">Profile</button>
+      <button class="tab-link" data-tab="settings">Settings</button>
+    </div>
+
+    <div class="tabs-content-wrapper">
+      
+      <div id="home" class="tab-content active">
+        <h3>Home Content</h3>
+        <p>Welcome back! This is your main dashboard view. Monitor your daily statistics, ongoing operations, and quick shortcuts smoothly from this centralized panel.</p>
+      </div>
+      
+      <div id="profile" class="tab-content">
+        <h3>Profile Settings</h3>
+        <p>Manage your account credentials, update your user profile properties, change authentication avatars, and verify contact points safely.</p>
+      </div>
+      
+      <div id="settings" class="tab-content">
+        <h3>System Preferences</h3>
+        <p>Adjust core system parameters, toggle dark-mode appearance, configure automated notifications, and update firewall security protocols.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

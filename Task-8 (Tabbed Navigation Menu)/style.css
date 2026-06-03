@@ -1,0 +1,126 @@
+/* --- Core Variables --- */
+:root {
+  --primary-accent: #5bc0de;  /* Soft light blue highlight color */
+  --bg-dark: #1e293b;          /* Professional deep slate bar color */
+  --bg-hover: #334155;         /* Smooth dark gray for link hover */
+  --text-active: #0f172a;      /* Bold dark text for main headings */
+  --text-muted: #475569;       /* Medium grey text for clean readability */
+}
+
+/* --- Global Elements Resets --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: #f1f5f9; /* Soft background tint */
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* --- Container Style --- */
+.tabs-container {
+  width: 100%;
+  max-width: 800px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+/* --- Dynamic Navigation Bar --- */
+.tabs-nav {
+  display: flex;
+  background-color: var(--bg-dark);
+  padding: 6px 12px 0 12px; /* Top cushioning layout */
+  gap: 4px;
+  border-bottom: 1px solid var(--bg-hover);
+}
+
+/* --- Modern Tab Buttons --- */
+.tab-link {
+  background: none;
+  border: none;
+  outline: none;
+  padding: 16px 28px;
+  color: #94a3b8;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  position: relative;
+  border-radius: 8px 8px 0 0;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Hover state interaction link */
+.tab-link:hover {
+  color: #f1f5f9;
+  background-color: var(--bg-hover);
+}
+
+/* Active tab state highlight (Selected tab rules) */
+.tab-link.active {
+  color: var(--bg-dark);
+  background-color: #ffffff; /* Seamless integration path merging into the content card */
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.02);
+}
+
+/* Top Accent Line Highlight on Active Tab */
+.tab-link.active::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: var(--primary-accent);
+  border-radius: 4px 4px 0 0;
+}
+
+/* --- Content Wrapper Panels --- */
+.tabs-content-wrapper {
+  padding: 40px;
+  background: #ffffff;
+}
+
+.tab-content {
+  display: none; /* Hide non-selected layout panels dynamically */
+}
+
+/* Displaying selected tab block dynamically with slide effect */
+.tab-content.active {
+  display: block;
+  animation: slideUpFade 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Content Inner Typography Formatting */
+.tab-content h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: var(--text-active);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.tab-content p {
+  color: var(--text-muted);
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+/* --- Premium Animations Keyframe --- */
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
